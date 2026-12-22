@@ -30,7 +30,7 @@ pipeline {
                 script {
                     withDockerRegistry(credentialsId: 'docker') {
                         sh "docker tag starbucks ritakumari93/starbucks:latest"
-                        sh "docker push ritakumari93/starbucks:latest"
+                        sh "docker push ritakumari93/starbucks:latest" 
                     }
                 }
             }
