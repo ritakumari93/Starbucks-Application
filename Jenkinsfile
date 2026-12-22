@@ -28,7 +28,7 @@ pipeline {
         stage("Tag & Push to DockerHub") {
             steps {
                 script {
-                    withDockerRegistry(credentialsId: 'docker') {
+                    withDockerRegistry(credentialsId: 'dockerhub-credentials') {
                         sh "docker tag starbucks ritakumari93/starbucks:latest"
                         sh "docker push ritakumari93/starbucks:latest" 
                     }
